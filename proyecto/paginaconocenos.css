@@ -1,0 +1,189 @@
+/*sebastian Meneses proyecto web pagina "yiko yiko "*/
+* {
+    margin: 0rem;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+/*Titulo-Logo*/
+.titulo {
+    width: 30%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo{
+    background-color: #ff0000;
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: black;
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+
+h1 {
+    padding: 2rem;
+    font-size: 6rem;
+    font-family: "Protest Revolution", sans-serif;
+    text-shadow: 1rem 0rem 1rem white;
+
+}
+
+footer {
+    padding: 20px;
+    flex: 1;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+nav {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-top: 0.1rem solid black;
+    padding: 1.5rem;
+    font-family: "Protest Revolution", sans-serif;
+}
+
+.menu1 {background-color: rgb(255, 0, 0);}
+
+
+nav>a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    font-size: 2.6rem;
+}
+
+.Indice a:hover {
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+    border-radius: 2rem;
+}
+
+.Indice {
+    overflow: hidden;
+    border-color: white;
+    font-size: large;
+}
+
+.Indice a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 1rem;
+    display: block;
+}
+
+/* footer */
+
+footer {
+
+    color: white;
+    text-align: center;
+    padding: 2rem; 
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 2rem; 
+}
+
+footer .social-icons {
+    margin-top: 1rem; 
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+
+hr {
+    
+    width: 80%;
+    margin: 5rem auto;
+}
+
+footer .social-icons img {
+    width: 3.1rem; 
+    height: 2.8rem;
+    transition: 0.3s ease; 
+}
+
+footer .social-icons img:hover {
+    transform: scale(1.2);
+}
+
+.concepto1{
+    background-color: rgb(255, 255, 255);
+    text-align: left;
+    font-size: 2.5rem;
+    padding-left: 28%;
+    padding-right: 18% ;
+}
+
+.concepto1 p{
+    padding-top: 3%;
+    padding-bottom: 3%;
+}
+
+.concepto-1{
+    background-color: rgb(255, 255, 255);
+  font-family: "Bubblegum Sans", sans-serif;
+    padding-left:20% ;
+    padding-bottom: 5%;
+    font-size: 4rem;
+    
+}
+
+.concepto1 p::first-letter {
+    font-size: 5rem;
+    color: #ff6347; 
+ 
+    margin-right: 0.5rem; 
+    float: left; 
+}
+
+.concepto1 p {
+    font-size: 2.5rem;
+    padding: 3% 0;
+    transition: color 0.3s ease, transform 0.s ease;
+}
+
+.concepto1 p:hover {
+    color: #958b8a; 
+    transform: scale(1.05); 
+}
+
+.imagenes-salon {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2rem; 
+    justify-items: center; 
+    margin: 4rem auto;
+    width: 80%;
+}
+
+.imagenes-salon img {
+    max-width: 100%; 
+    height: auto; 
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.imagen3 {
+    grid-column: span 2; 
+    width: 50%; 
+    margin: 0 auto;
+}
+
+.imagen2{
+    width: 91%;
+}
+

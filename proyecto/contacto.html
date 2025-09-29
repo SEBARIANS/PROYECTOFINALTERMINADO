@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-Es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contacto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
+    <link rel="icon" href="IMG/logo 1.png" type="image/x-icon">
+    <title>YIKO YIKO</title>
+</head>
+
+<body>
+    <header>
+        <div class="colortitulo">
+        <div class="logo">
+            <img class="titulo" src="IMG/logo 1.png" alt="Logo">
+        </div>
+        <nav class="Indice">
+            <a href="proyectoinicio.html">INICIO</a>
+            <a href="proyectoplatosyikoyiko.html">PLATOS</a>
+            <a href="paginaconocenos.html">CONOCEMOS</a>
+            <a href="menu.html">CARTA</a>
+            <a href="contacto.html">CONTACTO</a>
+        </nav></div>
+        <h1 class="titulo-menu">ENCUENTRANOS EN:</h1>
+        <div class="mapa">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3530.6661302085977!2d-77.0068515!3d-12.0769869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c6290e927bdf%3A0xa27009f42c448011!2sYiko%20Yiko!5e1!3m2!1ses-419!2spe!4v1758997826767!5m2!1ses-419!2spe"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <HR>
+        </HR>
+        <h1 class="titulo-menu">HORARIOS:</h1>
+        <div class="Horarios">
+            <ul>
+                <li><span class="dias">Lunes a Viernes:</span> 10:00 AM - 12:00 AM</li>
+                <li><span class="dias">Sábado:</span> 10:00 AM - 1:00 AM</li>
+                <li><span class="dias">Domingo:</span> 10:00 AM - 12:00 AM</li>
+            </ul>
+        </div>
+        <hr>
+        <h1 class="titulo-menu">RESERVAS:</h1>
+        <main>
+            <section class="menu-description">
+                <h2>Disfruta de un menú único</h2>
+                <p>Todos los días en Yiko Yiko, ven y comparte tus mejores momentos aquí
+                    y acogedor.</p>
+            </section>
+
+            <section class="occasion">
+                <h2>¿Tienes una ocasión especial?</h2>
+                <p>O simplemente quieres una experiencia culinaria inolvidable?</p>
+                <p>No lo pienses más, reserva tu mesa ahora y asegúrate de tener un lugar en nuestra casa.</p>
+            </section>
+
+            <section class="reservation-info">
+                <h3>Reserva fácil y rápido</h3>
+                <ul>
+                    <li>✨ Atención personalizada</li>
+                    <li>🕒 Horarios flexibles para tu comodidad</li>
+                    <li>🍴 Opciones especiales para grupos y eventos</li>
+                </ul>
+            </section>
+        </main>
+        <BR></BR>
+        <div class="formulario">
+            <h2>Reserva Tu Mesa</h2>
+            <form action="reservar" method="post">
+                <label for="nombre">Nombre y Apellidos:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="mesa">Número de Mesa:</label>
+                <input type="number" id="mesa" name="mesa" placeholder="Ejemplo: 5" required>
+
+                <label for="comentario">Comentario:</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Comentarios opcionales..."></textarea>
+
+                <button type="submit">Reservar</button>
+            </form>
+        </div>
+        <audio id="audio-background" autoplay loop>
+            <source src="Audio/musica de fondo.mp3" type="audio/mp3">
+        </audio>
+
+        <footer>
+          <p>📍 Av. San Juan 388, San Luis 15021 </p>
+        <p>☎️ Teléfono: +51 937 171 612</p>
+        <p>⏰ Horarios: Lunes a Domingo, 10:00 AM - 12:00 AM</p> <br>
+        <p>"Yiko Yiko sabor rápido, frescura que atrapa."</p> <br>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/YikoYikoOficial/" target="_blank"><img
+                    src="IMG/facebook.PNG" alt="Facebook"></a>
+            <a href="https://www.instagram.com/yikoyiko_oficial/"
+                target="_blank"><img src="IMG/instagram.PNG" alt="Instagram"></a>
+            <a href="https://wa.link/kp4zow" target="_blank"><img src="IMG/whatssap.png" alt="WhatsApp"></a>
+            <a href="https://www.tiktok.com/@yikoyikooficial?_t=ZS-905cJCct9fR&_r=1" target="_blank"><img src="IMG/logo tiktok.jpg" alt="tiktok"></a>
+            <a href="https://www.youtube.com/@yikochannel/videos" target="_blank"><img src="IMG/logo youtube.png" alt="youtube"></a>
+            </div>
+            <p>&copy; 2025 Yiko yiko | Trabajo final</p>
+        </footer>
+</body>
+
+</html>

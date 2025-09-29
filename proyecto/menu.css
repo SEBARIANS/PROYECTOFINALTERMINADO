@@ -1,0 +1,440 @@
+/*sebastian Meneses proyecto web pagina "yiko yiko "*/
+* {
+    margin: 0rem;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+/*Titulo-Logo*/
+.titulo {
+    width: 30%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.colortitulo{
+    background-color: #ff0000;
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+}
+
+
+
+
+footer {
+    padding: 20px;
+    flex: 1;
+    background-color: brown;
+    text-align: center;
+}
+
+nav {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-top: 0.1rem solid black;
+    padding: 1.5rem;
+    font-family: "Protest Revolution", sans-serif;
+}
+
+nav>a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    font-size: 2.6rem;
+}
+
+.Indice a:hover {
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+    border-radius: 2rem;
+}
+
+.Indice {
+    overflow: hidden;
+    border-color: white;
+    font-size: large;
+}
+
+.Indice a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 1rem;
+    display: block;
+}
+
+/* footer */
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem; 
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 2rem; 
+}
+
+footer .social-icons {
+    margin-top: 1rem; 
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+
+hr {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+footer .social-icons img {
+    width: 3.1rem; 
+    height: 2.8rem;
+    transition: 0.3s ease; 
+}
+
+footer .social-icons img:hover {
+    transform: scale(1.2);
+}
+
+footer > p{
+    font-size: 2rem;
+}
+
+.titulo-menu{
+    background-color: rgb(255, 255, 255);
+    font-family: "Protest Revolution", sans-serif;
+    padding-left: 10%;
+    padding-bottom: 5%;
+    font-size: 4rem;
+    text-shadow: 1rem 0rem 1rem white;
+    background-image: none;
+}
+
+.platos-principales{
+    padding-left: 15%;
+    color: rgb(0, 0, 0);
+  font-family: "Bubblegum Sans", sans-serif;
+}
+
+/* carrusel de imagenes*/
+.carrusel-de-imagenes {
+    position: relative;
+    max-width: 50rem;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Estilo de las imágenes */
+.imagenes img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Botones de navegación */
+.anterior, .siguiente {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    font-size: 20px;
+    border-radius: 50%;
+    user-select: none;
+}
+
+.anterior {
+    left: 10px;
+}
+
+.siguiente {
+    right: 10px;
+}
+
+
+.punto {
+    height: 15px;
+    width: 15px;
+    margin: 5px;
+    display: inline-block;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.punto.activo {
+    background-color: #000000;
+}
+
+.imagenes {
+    display: none;
+    animation: fade 1.5s;
+}
+
+@keyframes fade {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 2rem;
+}
+
+/* Lista de menú */
+.menu-lista{
+    font-size: 2rem;
+
+}
+
+.menu1{
+    padding-left: 35%;
+}
+.menu-lista li{
+    margin: 1rem;
+
+}
+
+
+.caja {
+    padding-left: 20%;
+    padding-right: 15%;
+    display: flex;
+    border-radius: 1rem;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.imagen {
+    width: 30%;
+    object-fit: cover;
+}
+
+.contenido {
+    padding: 1rem;
+background-color: #f18e0d;
+    color: rgb(255, 255, 255);
+    width: 60%;
+    padding-top: 5%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.galeria1 img{
+    height: auto;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+    z-index: 1;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2rem;
+    width: 80%;
+    margin: 2rem auto 2rem auto;
+
+}
+
+section>img {
+    max-width: 100%;
+}
+
+.primera-galeria{
+    width: 80%;
+    margin: 2rem auto;
+    column-count: 4;
+    column-gap: 2rem;
+    column-rule: 0.2rem dotted black;
+    text-align: center;
+    font-family: "Overpass", sans-serif;
+    font-size: 2rem;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 1.4rem;
+    }
+    .titulo-menu {
+        font-size: 3rem;
+        padding-left: 5%;
+    }
+
+    .platos-principales {
+        font-size: 2rem;
+        padding-left: 10%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    nav > a {
+        font-size: 2rem;
+        padding: 0.5rem;
+        margin: 0.5rem 0;
+    }
+
+    .carrusel-de-imagenes {
+        max-width: 100%;
+    }
+
+
+    .imagenes img {
+        width: 100%;
+    }
+
+    .menu1 {
+        padding-left: 10%;
+    }
+
+    .menu-lista {
+        font-size: 1.6rem;
+    }
+
+    .caja {
+        flex-direction: column;
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .imagen {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .contenido {
+        width: 100%;
+        padding: 1rem;
+        text-align: left;
+    }
+
+    .galeria1 {
+        column-count: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    .primera-galeria {
+        column-count: 1;
+    }
+
+    .tabla {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    table {
+        font-size: 1.4rem;
+    }
+
+    footer .social-icons img {
+        width: 2.5rem;
+        height: 2.3rem;
+    }
+
+    .lista-choritos {
+        padding: 1rem;
+    }
+
+    .img-tabla img {
+        width: 80%;
+    }
+}
+
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .titulo-menu {
+        font-size: 4rem;
+        padding-left: 5%;
+    }
+
+    .platos-principales {
+        font-size: 2.5rem;
+        padding-left: 10%;
+    }
+
+    .carrusel-de-imagenes {
+        max-width: 80%;
+    }
+
+    .galeria1 {
+        column-count: 2;
+    }
+
+    .primera-galeria {
+        column-count: 2;
+    }
+
+    .caja {
+        flex-direction: row;
+        padding-left: 15%;
+        padding-right: 15%;
+    }
+
+    .imagen {
+        width: 40%;
+    }
+    .contenido {
+        width: 60%;
+        text-align: center;
+    }
+}
+
+@media (min-width: 1025px) {
+    .menu-lista {
+        font-size: 2rem;
+    }
+
+    .menu1 {
+        padding-left: 35%;
+    }
+
+    .tabla {
+        width: 80%;
+        padding: 2rem;
+    }
+
+    .img-tabla img {
+        width: 40%;
+    }
+}

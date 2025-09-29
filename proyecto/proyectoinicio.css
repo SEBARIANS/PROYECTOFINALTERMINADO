@@ -1,0 +1,256 @@
+/*Sebastian  proyecto web pagina "yiko yiko"*/
+* {
+    margin: 0rem;
+    box-sizing: border-box;
+}
+
+header {background-color: red;}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+h2{padding: 2rem;}
+
+
+
+section> h2 {color: rgba(255, 230, 0, 0.871);}
+.comentarios-titulo{ text-align: center;}
+
+.amarillo {
+    color: yellow;
+}
+
+h1 {
+    padding: 2rem;
+    font-size: 6rem;
+
+  font-family: "Bubblegum Sans", sans-serif;
+
+
+
+}
+/*Titulo-Logo*/
+.titulo {
+    width: 30%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo{
+    padding-bottom: 0rem;
+    padding-top: 0rem;
+}
+
+.texto-centrado {
+    text-align: center;
+}
+
+nav {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-top: 0.1rem solid black;
+    padding: 1.5rem;
+    font-family: "Protest Revolution", sans-serif;
+}
+
+nav>a {
+    text-decoration: none; 
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    font-size: 2.6rem;
+}
+
+.Indice a:hover {
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+    border-radius: 2rem;
+}
+
+.img-cabecera {
+    background-image: url(IMG/fondopagina1.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 50rem;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2rem;
+    width: 80%;
+    margin: 2rem auto 2rem auto;
+
+}
+
+section>img {
+    max-width: 100%;
+}
+
+.primera-galeria{
+    width: 80%;
+    margin: 2rem auto;
+    column-count: 4;
+    column-gap: 2rem;
+    column-rule: 0.2rem dotted black;
+    text-align: center;
+    font-family: "Overpass", sans-serif;
+    font-size: 2rem;
+}
+
+.Indice {
+    overflow: hidden;
+    border-color: white;
+    font-size: large;
+}
+
+.Indice a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 1rem;
+    display: block;
+}
+
+.texto-principal{
+    text-align: center;
+    font-size: 2.5rem;
+    width: 80%;
+    margin: 2rem auto;
+    column-count: 2;
+    column-gap: 2rem;
+    column-rule: 0.2rem dotted white;
+}
+
+.galeria1 img{
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid white;
+    transition: all 0.5s ease;
+    z-index: 1;
+}
+
+.galeria1 img:hover{
+    border: 3px solid red;
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+hr {
+    width: 80%;
+    margin: 50px auto;
+}
+
+/*ubicacion*/
+
+.ubicacion-local {
+    background-color: #c24c1d; 
+    color: white; 
+    padding: 4rem 2rem; 
+    text-align: center; 
+    font-family: "Overpass", sans-serif; 
+}
+
+.ubicacion-local h2 {
+    font-size: 3.9rem; 
+    margin-bottom: 2rem; 
+    text-transform: uppercase; 
+    color: #ffffff; 
+      font-family: "Bubblegum Sans", sans-serif;
+}
+
+.contenido-ubicacion {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    gap: 2rem; 
+    margin: 0 auto; 
+    max-width: 1200px; 
+}
+
+.texto-ubicacion {
+    flex: 1;
+    font-size: 2rem; 
+    line-height: 1.8; 
+    text-align: left; 
+}
+
+.imagen-ubicacion {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-ubicacion img {
+    max-width: 90%; 
+    border-radius: 10px; 
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5); 
+}
+
+@media (max-width: 768px) {
+    .contenido-ubicacion {
+        flex-direction: column; 
+    }
+
+    .texto-ubicacion {
+        text-align: center; 
+    }
+
+    .imagen-ubicacion img {
+        max-width: 100%; 
+    }
+}
+
+/*Comentarios de Clientes*/
+
+.comentarios{
+    width: 80%;
+    margin: 2rem auto;
+    column-count: 3;
+    column-gap: 2rem;
+    column-rule: 0.2rem dotted black;
+    text-align: center;
+    font-family: "Overpass", sans-serif;
+    font-size: 2rem;
+    border-top: 0.1rem solid white;
+}
+
+/* footer */
+
+footer {
+    background-color: #000000;
+    color: white; 
+    text-align: center; 
+    padding: 2rem; 
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 2rem; 
+}
+
+footer .social-icons {
+    margin-top: 1rem; 
+    display: flex;
+    justify-content: center; 
+    gap: 2rem; 
+}
+
+footer .social-icons img {
+    width: 3.1rem; 
+    height: 2.8rem;
+    transition: 0.3s ease; 
+}
+
+footer .social-icons img:hover {
+    transform: scale(1.2); 
+}
